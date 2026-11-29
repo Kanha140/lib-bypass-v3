@@ -737,7 +737,17 @@
       "credits_spent": 25,
       "created_at": "2026-11-29 16:12:49",
       "status": "ACTIVE"
+    },
+    {
+      "id": 68,
+      "user_id": 1442600949414756423,
+      "license_key": "BR-UY4V-8H6M",
+      "username": "BR-UY4V-8H6M",
+      "days": 1,
+      "credits_spent": 1,
+      "created_at": "2026-11-29 19:38:42",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795981118.5370708
+  "updated_at": 1795981123.727931
 }
