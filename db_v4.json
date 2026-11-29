@@ -671,7 +671,17 @@
       "credits_spent": 25,
       "created_at": "2026-11-29 09:53:03",
       "status": "ACTIVE"
+    },
+    {
+      "id": 62,
+      "user_id": 1458905188667621392,
+      "license_key": "BR-DNAH-3EU3",
+      "username": "BR-DNAH-3EU3",
+      "days": 30,
+      "credits_spent": 25,
+      "created_at": "2026-11-29 11:19:20",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795951157.0084674
+  "updated_at": 1795951163.3446531
 }
