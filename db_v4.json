@@ -687,7 +687,17 @@
       "credits_spent": 25,
       "created_at": "2026-11-29 11:19:20",
       "status": "ACTIVE"
+    },
+    {
+      "id": 63,
+      "user_id": 1458905188667621392,
+      "license_key": "BR-UGVX-2TXJ",
+      "username": "BR-UGVX-2TXJ",
+      "days": 30,
+      "credits_spent": 25,
+      "created_at": "2026-11-29 13:18:38",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795958316.6471
+  "updated_at": 1795958323.256407
 }
