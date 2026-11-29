@@ -147,7 +147,17 @@
       "credits_spent": 25,
       "created_at": "2026-11-28 09:45:52",
       "status": "ACTIVE"
+    },
+    {
+      "id": 12,
+      "user_id": 1387094143037214724,
+      "license_key": "BR-ZRJJ-TQF7",
+      "username": "BR-ZRJJ-TQF7",
+      "days": 1,
+      "credits_spent": 1,
+      "created_at": "2026-11-29 07:22:52",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795936877.6042097
+  "updated_at": 1795936972.8813524
 }
