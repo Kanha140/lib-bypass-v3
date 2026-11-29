@@ -777,7 +777,17 @@
       "credits_spent": 1,
       "created_at": "2026-11-29 20:12:21",
       "status": "DELETED"
+    },
+    {
+      "id": 72,
+      "user_id": 1530209496570532041,
+      "license_key": "BR-7UUH-PZ6H",
+      "username": "BR-7UUH-PZ6H",
+      "days": 3,
+      "credits_spent": 3,
+      "created_at": "2026-11-29 20:26:20",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795983891.5323098
+  "updated_at": 1795983985.0516613
 }
