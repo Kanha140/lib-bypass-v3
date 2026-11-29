@@ -56,7 +56,7 @@
     },
     {
       "user_id": 1442600949414756423,
-      "credits": 999609,
+      "credits": 999608,
       "added_by": 0,
       "created_at": "2026-11-24 08:07:25"
     },
@@ -747,7 +747,17 @@
       "credits_spent": 1,
       "created_at": "2026-11-29 19:38:42",
       "status": "ACTIVE"
+    },
+    {
+      "id": 69,
+      "user_id": 1442600949414756423,
+      "license_key": "BR-7GSP-A5GU",
+      "username": "BR-7GSP-A5GU",
+      "days": 1,
+      "credits_spent": 1,
+      "created_at": "2026-11-29 19:39:41",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795981125.2437947
+  "updated_at": 1795981182.0896878
 }
