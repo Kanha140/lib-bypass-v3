@@ -797,7 +797,17 @@
       "credits_spent": 1,
       "created_at": "2026-11-29 20:27:12",
       "status": "DELETED"
+    },
+    {
+      "id": 74,
+      "user_id": 1442600949414756423,
+      "license_key": "BR-CA4H-LGS5",
+      "username": "BR-CA4H-LGS5",
+      "days": 1,
+      "credits_spent": 1,
+      "created_at": "2026-11-29 20:46:12",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1795985171.2245202
+  "updated_at": 1795985178.3519027
 }
