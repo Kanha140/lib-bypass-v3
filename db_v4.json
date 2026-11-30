@@ -817,7 +817,17 @@
       "credits_spent": 1,
       "created_at": "2026-11-29 20:56:53",
       "status": "DELETED"
+    },
+    {
+      "id": 76,
+      "user_id": 1458905188667621392,
+      "license_key": "BR-2VQ2-JEW2",
+      "username": "BR-2VQ2-JEW2",
+      "days": 30,
+      "credits_spent": 25,
+      "created_at": "2026-11-30 08:03:45",
+      "status": "ACTIVE"
     }
   ],
-  "updated_at": 1796025822.947137
+  "updated_at": 1796025829.8154523
 }
